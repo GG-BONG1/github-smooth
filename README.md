@@ -20,9 +20,10 @@
 
 **获取 exe**：
 
+- **直接下载**：[Releases v1.0.0](https://github.com/GG-BONG1/github-smooth/releases/tag/v1.0.0) → `GitHubSmooth.exe`（199 KB，CI 自动构建）；
 - 本地 Windows 10/11 运行 `powershell -ExecutionPolicy Bypass -File .\build.ps1` → `dist\GitHubSmooth.exe`（可改名为 `GitHub畅行助手.exe`）；
 - 或从 GitHub Actions 的 artifacts 下载；
-- 或推送 `v1.0.0` 之类的 tag，从 Releases 下载自动构建的 `GitHubSmooth.exe`。
+- 或推送 `v*` tag，自动构建并发布新的 Release。
 
 > exe 在普通桌面账户下会把数据放在 `%LOCALAPPDATA%\GitHubSmooth`，下载目录优先 `下载\GitHubSmooth`；当这些路径不可写时（受限/沙箱会话）回退到 exe 同级的 `data\`。开发机就是后一种情况。界面上“打开数据目录”可定位实际路径。
 
