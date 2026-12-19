@@ -1,0 +1,29 @@
+# Build output
+dist/
+*.exe
+*.pdb
+*.dll
+*.cache
+
+# Runtime data (settings, logs, caches, downloads)
+data/
+tmp/
+downloads/
+
+# Dev / tooling
+tools/__pycache__/
+*.pyc
+.vs/
+*.user
+*.suo
+.idea/
+.vscode/
+*.swp
+*~
+
+# Archives / temp / logs
+*.zip
+*.7z
+*.part
+*.tmp
+*.log
